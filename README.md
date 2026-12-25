@@ -12,6 +12,8 @@ I led a team of four building an investigation game about the Philippine legal s
 
 [Explore the Godot project](https://github.com/cedcedie/capstone-game-case-no-zero/tree/main/case-no-zero)
 
+[Explore my other Godot game, Germ Buster](https://github.com/cedcedie/germ-buster-project)
+
 ## Web projects
 
 <details>
