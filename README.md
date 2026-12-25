@@ -1,39 +1,30 @@
-# Hi, I'm Cydric James Bulan
+# Hi, I'm Cydric.
 
-I'm a freelance software developer. I work directly with clients to build and maintain web and mobile apps. I also make games in Godot.
+Freelance software developer. I build web and mobile apps for businesses. I also make games in Godot.
 
-[View my portfolio](https://cydric-dev.vercel.app) · [Email me](mailto:cedricjamesbulan@gmail.com)
+[Portfolio](https://cydric-dev.vercel.app)  ·  [Email me](mailto:cedricjamesbulan@gmail.com)
 
-## Case No. Zero
+### My week on GitHub
 
-[![A scene from Case No. Zero](https://cydric-dev.vercel.app/work/case-zero.webp)](https://github.com/cedcedie/capstone-game-case-no-zero)
+```text
+Mon   ██████████████████▉   387
+Tue   ████████████████████  410
+Wed   ██████████████▋       301
+Thu   █████████████████▊    364
+Fri   ███████████▎          231
+Sat   █████████████         267
+Sun   ██████                124
+```
 
-I led a team of four building an investigation game about the Philippine legal system. I wrote the branching dialogue, evidence collection and save system in GDScript.
-
-[Explore the Godot project](https://github.com/cedcedie/capstone-game-case-no-zero/tree/main/case-no-zero)
-
-[Explore my other Godot game, Germ Buster](https://github.com/cedcedie/germ-buster-project)
-
-## Web projects
-
-<details>
-<summary><strong>DRIM IMS</strong> · Inventory across two warehouses</summary>
-
-I replaced paper forms and Excel with a system that 21 staff use to track over 1,000 products from 90 suppliers. I still maintain it.
-
-**Built with** Next.js, TypeScript, Prisma and PostgreSQL
-
-![DRIM inventory interface](https://cydric-dev.vercel.app/work/drim-ims.webp)
-
-</details>
+<sub>GitHub contributions by weekday · Dec 21, 2025 – Dec 25, 2026</sub>
 
 <details>
-<summary><strong>Tara</strong> · Group trips in the Philippines</summary>
+<summary>What's in my toolkit?</summary>
 
-Travelers can compare departure dates, prices and remaining seats, then save trips to a shortlist.
-
-**Built with** Next.js and TypeScript
-
-![Tara trip finder](https://cydric-dev.vercel.app/work/tara.webp)
+| | Tools |
+| --- | --- |
+| Web | TypeScript, React, Next.js |
+| Data | PostgreSQL, Prisma |
+| Games | Godot, GDScript |
 
 </details>
